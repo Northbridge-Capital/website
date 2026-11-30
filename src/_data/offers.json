@@ -4,94 +4,94 @@
     "title": "Asymmetric opportunities",
     "desc": "Positions where the potential gain clearly outweighs the potential loss.",
     "icon": "skew",
-    "back": "We look for prices that leave out a realistic outcome. When we find one, we take a small, defined risk for the chance of a large move.",
+    "back": "We look for prices that leave out a realistic outcome, then take a small, defined risk for exposure to it.",
     "video": "card1",
-    "intro": "We don't try to predict the future. We look for prices that ignore an outcome that could plausibly happen, and pay little for exposure to it.",
-    "detail": "Most of the work is waiting. Good asymmetric trades are rare, and we would rather pass than force one. Before we consider what a trade could make, we know what it could cost.",
+    "intro": "An asymmetric trade risks little to make a lot. These trades appear when a market prices only the expected outcome and ignores one that is less likely but entirely plausible.",
+    "detail": "They are rare, so most of the work is screening and waiting. The cost of being wrong is fixed before entry, which lets us hold a position long enough for the outcome to play out.",
     "points": [
       {
-        "title": "Known downside",
-        "text": "The worst case and its cost are clear before a position is opened."
+        "title": "Loss fixed at entry",
+        "text": "The maximum loss is known before a position is opened, not discovered later."
       },
       {
-        "title": "Mispriced outcomes",
-        "text": "We look for markets that ignore a plausible result, good or bad."
+        "title": "Payoff, not prediction",
+        "text": "We don't need to be right most of the time, only to be paid well when we are."
       },
       {
-        "title": "Patience",
-        "text": "Ordinary trades are passed over. Our attention goes to the rare lopsided ones."
+        "title": "Selective by design",
+        "text": "Most candidates fail the screen. Passing on a trade costs nothing."
       }
     ]
   },
   {
     "slug": "fundamental-analysis",
     "title": "Fundamental analysis",
-    "desc": "Understanding a business and its market before we trade it.",
+    "desc": "Company-level research into what a business is actually worth.",
     "icon": "scan",
-    "back": "We read the filings, study the industry and build our own view of value. Every position rests on a case we can explain.",
+    "back": "We read the filings, model the economics of the business and compare our estimate of value with the market's price.",
     "video": "card2",
-    "intro": "We work out what a company is worth and what the market believes. The gap between the two is where opportunities are.",
-    "detail": "We start from primary sources: reports, accounts and industry data, run through our own models. Each idea ends as a short written case: what we expect to happen, and why.",
+    "intro": "Price is what the market currently believes. Value is what the business will actually earn. Fundamental work measures the gap between the two.",
+    "detail": "Our models are built from primary sources: annual reports, accounts and industry data. Each view ends as a short written case that states what we expect, by when, and what would prove us wrong.",
     "points": [
       {
         "title": "Primary sources",
-        "text": "Company reports and raw data come before anyone else's summary."
+        "text": "Filings and raw data come before broker notes and other summaries."
       },
       {
-        "title": "Value against price",
-        "text": "We estimate what something is worth, then compare it with what the market pays."
+        "title": "A falsifiable case",
+        "text": "Every view states in advance what would prove it wrong."
       },
       {
-        "title": "Written down",
-        "text": "Every idea is written up so it can be challenged before capital is committed."
+        "title": "Catalysts and timing",
+        "text": "We name what should close the gap between price and value, and when."
       }
     ]
   },
   {
     "slug": "data-driven-insights",
     "title": "Data-driven insights",
-    "desc": "Research and software we build ourselves, tested against the evidence.",
+    "desc": "A shared research platform for data, features and backtests.",
     "icon": "fit",
-    "back": "We write the code, models and data pipelines we rely on. They test what we believe, surface patterns worth a closer look and measure our own decisions.",
+    "back": "Market and alternative data, shared features and a backtesting engine. Built in-house and used by every strategy.",
     "video": "card3",
-    "intro": "Our team combines finance, data science and quantitative research. Data does not replace judgment. It shows where judgment is wrong.",
-    "detail": "Everything is built in-house and tested on history before we rely on it. We also log our own decisions, so over time we can see where we are good and where we are not.",
+    "intro": "Every strategy works from the same data and the same definitions. When one team says “high volatility”, it means exactly what every other team means.",
+    "detail": "Common features such as market regimes are computed once, centrally. Strategies then test against identical history, so results can be compared and no edge is an artefact of one team's data.",
     "points": [
       {
-        "title": "Built in-house",
-        "text": "Our models and data pipelines are our own, so we know exactly how they behave."
+        "title": "One source of truth",
+        "text": "Data is cleaned and stored once, then shared across all strategies."
       },
       {
-        "title": "Tested on history",
-        "text": "A pattern has to hold up in past data before it influences a trade."
+        "title": "Shared definitions",
+        "text": "Regime and risk features are computed centrally, not reinvented by each team."
       },
       {
-        "title": "Measured honestly",
-        "text": "We record decisions and outcomes, and study the misses as closely as the wins."
+        "title": "Comparable results",
+        "text": "Every backtest runs on the same history, costs and assumptions."
       }
     ]
   },
   {
     "slug": "disciplined-risk-management",
     "title": "Disciplined risk management",
-    "desc": "Limits that protect our capital, so we can keep trading.",
+    "desc": "An independent risk function with hard limits and a veto.",
     "icon": "vol",
-    "back": "No single position can hurt the firm. Size, loss limits and exposure are set in advance and checked across everything we hold.",
+    "back": "Risk sits outside the strategies. It sets hard limits, can block any trade and can halt trading altogether.",
     "video": "card4",
-    "intro": "The capital we trade is our own, and the first job is to still have it tomorrow. Risk is designed before a trade, not managed after it.",
-    "detail": "We look at how positions behave together and what a sharp market move would do to them. A bad period should be uncomfortable, never decisive.",
+    "intro": "The people who propose trades are not the people who approve them. Risk oversight is independent of every strategy and has the final say before anything is executed.",
+    "detail": "Hard limits apply to individual positions and to the firm as a whole. In a market-wide stress event, risk can override the book, and every override is logged and reviewed afterwards.",
     "points": [
       {
-        "title": "Size set up front",
-        "text": "What can be at stake is decided before a position is opened."
+        "title": "Hard limits",
+        "text": "Limits are enforced automatically, not negotiated trade by trade."
       },
       {
-        "title": "The whole book",
-        "text": "We measure combined exposure, because positions can fall together."
+        "title": "A veto and a kill switch",
+        "text": "Risk can stop a single order or halt all trading."
       },
       {
-        "title": "Built for stress",
-        "text": "We ask how a sudden, violent move would hit us, and keep the answer acceptable."
+        "title": "Logged overrides",
+        "text": "Every intervention is recorded with its reason, then reviewed."
       }
     ]
   }

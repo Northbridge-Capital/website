@@ -2,25 +2,25 @@
   {
     "slug": "disciplined-strategy",
     "title": "Disciplined strategy",
-    "desc": "A written playbook, applied the same way every time.",
+    "desc": "Strategies propose positions. They never trade.",
     "tags": [
-      "Process",
-      "Repeatable"
+      "Targets",
+      "Netting"
     ],
-    "intro": "Markets reward consistency and punish improvisation. We agree on the rules in a calm moment and follow them when things are not calm.",
-    "detail": "The playbook changes, but only deliberately. After each period we review what happened, separate skill from luck and change a rule only when the evidence supports it.",
+    "intro": "Each strategy team sends one thing: the position it wants to hold. Turning those targets into trades is handled centrally, the same way for every team.",
+    "detail": "Portfolio construction adds up the targets for each instrument, applies limits and trading costs, and sets one firm-wide position. Execution then trades only the difference between that target and what we already hold.",
     "points": [
       {
-        "title": "Written rules",
-        "text": "The process is documented well enough for a new colleague to follow."
+        "title": "Targets, not orders",
+        "text": "Strategies state what they want to hold. Execution is a separate job."
       },
       {
-        "title": "Same checks for every idea",
-        "text": "Every idea answers the same questions, whoever proposes it."
+        "title": "One net position",
+        "text": "Opposing views from two strategies offset before anything is traded."
       },
       {
-        "title": "Regular review",
-        "text": "The playbook is reviewed on a fixed rhythm, never changed on impulse."
+        "title": "Only the difference",
+        "text": "We trade the gap between target and holding, which keeps costs down."
       }
     ],
     "video": "disciplined-strategy",
@@ -28,36 +28,36 @@
     "notes": [
       {
         "label": "Our rule",
-        "text": "If a rule can't be written down, we don't trade on it."
+        "text": "Netting is arithmetic, not a decision."
       },
       {
-        "label": "Our habit",
-        "text": "After a losing streak we ask whether the rule failed or only the luck did."
+        "label": "Our saving",
+        "text": "When two strategies disagree, we trade the difference once, not both sides."
       }
     ]
   },
   {
     "slug": "deep-research",
     "title": "Deep research",
-    "desc": "Every idea is researched, written down and challenged before it is traded.",
+    "desc": "Ideas go live only if they hold up out of sample, after costs.",
     "tags": [
-      "Analysis",
-      "Data"
+      "Testing",
+      "Versions"
     ],
-    "intro": "An idea earns capital by surviving scrutiny. We research it properly, then let colleagues try to break it.",
-    "detail": "One of us does the research and writes a short case: what we expect to happen and why. The others look for the weak spots. If the idea still stands, we trade it.",
+    "intro": "A good-looking backtest is a starting point, not a result. Before anything trades, it has to work on data it was never fitted to, with realistic costs deducted.",
+    "detail": "Filters that refine a signal face the same test: they must beat the raw signal on risk-adjusted returns. Any change to a model creates a new version with a fresh track record, so past results always describe the model that produced them.",
     "points": [
       {
-        "title": "The right question",
-        "text": "We decide what we need to find out before we collect any data."
+        "title": "Out of sample",
+        "text": "Results must hold on data the model has never seen."
       },
       {
-        "title": "Plainly written",
-        "text": "The idea and the reasoning go on paper, so anyone can follow them."
+        "title": "After costs",
+        "text": "Commissions, spreads and market impact are deducted before we judge."
       },
       {
-        "title": "Challenged first",
-        "text": "A colleague tries to prove the idea wrong before any capital is used."
+        "title": "Versioned models",
+        "text": "Every change starts a new version with its own history."
       }
     ],
     "video": "deep-research",
@@ -65,36 +65,36 @@
     "notes": [
       {
         "label": "Our test",
-        "text": "An idea is ready when a colleague has tried to prove it wrong and couldn't."
+        "text": "A filter can shrink a position, never enlarge it."
       },
       {
-        "label": "Our source",
-        "text": "We read the original filing before anyone's summary of it."
+        "label": "Our record",
+        "text": "Change the model, and its track record starts again."
       }
     ]
   },
   {
     "slug": "capital-discipline",
     "title": "Capital discipline",
-    "desc": "Clear rules for when our capital is used, and when it is not.",
+    "desc": "Capital follows results, measured strategy by strategy.",
     "tags": [
-      "Risk",
-      "Limits"
+      "Allocation",
+      "Accountability"
     ],
-    "intro": "There are no outside investors, so nobody else carries our mistakes. That makes us stricter about how capital is used, not looser.",
-    "detail": "Ideas and execution are kept apart. A trade is placed only inside agreed limits. When a limit is reached, we stop and understand why before we continue.",
+    "intro": "Each strategy is credited as if it had traded alone. That gives every team a clean record, even though the firm trades one combined book.",
+    "detail": "Capital weights are reviewed on a fixed schedule and lean toward equal risk across strategies, so no single approach dominates. Every position is logged at each stage, from raw signal to final target, so any decision can be traced.",
     "points": [
       {
-        "title": "Our own capital only",
-        "text": "We do not manage money for third parties."
+        "title": "Separate track records",
+        "text": "Each strategy's results are measured on their own."
       },
       {
-        "title": "Rules for the exit",
-        "text": "When a position closes is decided by rules, not by hope."
+        "title": "Balanced risk",
+        "text": "Weights lean toward equal risk across strategies."
       },
       {
-        "title": "A pause after losses",
-        "text": "When a stop is hit, we step back and review before trading on."
+        "title": "A full audit trail",
+        "text": "Raw size, adjusted size and final target are logged for every position."
       }
     ],
     "video": "capital-discipline",
@@ -102,7 +102,7 @@
     "notes": [
       {
         "label": "Our limit",
-        "text": "A trade only happens once its worst case is one we accept."
+        "text": "No single strategy is allowed to dominate the book."
       },
       {
         "label": "Our stake",
