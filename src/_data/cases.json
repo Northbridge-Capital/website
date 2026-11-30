@@ -2,25 +2,25 @@
   {
     "slug": "disciplined-strategy",
     "title": "Disciplined strategy",
-    "desc": "A written playbook, followed the same way every time.",
+    "desc": "A written playbook, applied the same way every time.",
     "tags": [
       "Process",
       "Repeatable"
     ],
-    "intro": "Markets tempt people to improvise. We reduce that by agreeing on the rules in a calm moment and applying them when things are not calm.",
-    "detail": "The playbook is a living document. After each period we look at what happened, separate skill from luck, and change a rule only when the evidence supports it.",
+    "intro": "Markets reward consistency and punish improvisation. We agree on the rules in a calm moment and follow them when things are not calm.",
+    "detail": "The playbook changes, but only deliberately. After each period we review what happened, separate skill from luck and change a rule only when the evidence supports it.",
     "points": [
       {
-        "title": "The rules are written",
-        "text": "Our process is documented well enough for a new colleague to follow it."
+        "title": "Written rules",
+        "text": "The process is documented well enough for a new colleague to follow."
       },
       {
-        "title": "Same checks, every idea",
-        "text": "Every idea passes the same questions, no matter who proposes it."
+        "title": "Same checks for every idea",
+        "text": "Every idea answers the same questions, whoever proposes it."
       },
       {
-        "title": "Reviewed on a rhythm",
-        "text": "We hold regular reviews and change the playbook deliberately, not on impulse."
+        "title": "Regular review",
+        "text": "The playbook is reviewed on a fixed rhythm, never changed on impulse."
       }
     ],
     "video": "disciplined-strategy",
@@ -39,25 +39,25 @@
   {
     "slug": "deep-research",
     "title": "Deep research",
-    "desc": "Every idea is researched, written down and challenged by the team.",
+    "desc": "Every idea is researched, written down and challenged before it is traded.",
     "tags": [
       "Analysis",
       "Data"
     ],
-    "intro": "Before we trade an idea, we research it properly and test it against our colleagues' scepticism.",
-    "detail": "One of us researches the idea and writes a short summary of what we expect to happen and why. The others then try to find the weak spots. We trade it only if the idea still makes sense after that.",
+    "intro": "An idea earns capital by surviving scrutiny. We research it properly, then let colleagues try to break it.",
+    "detail": "One of us does the research and writes a short case: what we expect to happen and why. The others look for the weak spots. If the idea still stands, we trade it.",
     "points": [
       {
-        "title": "Ask the right question",
-        "text": "We decide what we need to find out before we start collecting data."
+        "title": "The right question",
+        "text": "We decide what we need to find out before we collect any data."
       },
       {
-        "title": "Write it down plainly",
+        "title": "Plainly written",
         "text": "The idea and the reasoning go on paper, so anyone can follow them."
       },
       {
-        "title": "Let a colleague disagree",
-        "text": "Someone else tries to prove the idea wrong before any capital is used."
+        "title": "Challenged first",
+        "text": "A colleague tries to prove the idea wrong before any capital is used."
       }
     ],
     "video": "deep-research",
@@ -76,25 +76,25 @@
   {
     "slug": "capital-discipline",
     "title": "Capital discipline",
-    "desc": "Rules for how our money is used, and when it is not.",
+    "desc": "Clear rules for when our capital is used, and when it is not.",
     "tags": [
       "Risk",
       "Limits"
     ],
-    "intro": "There are no outside investors, so no one else bears our mistakes. That makes us stricter, not looser, about how capital is deployed.",
-    "detail": "We keep clear lines between ideas and execution. A trade is placed only inside agreed limits, and when a limit is reached we stop and look at why before we continue.",
+    "intro": "There are no outside investors, so nobody else carries our mistakes. That makes us stricter about how capital is used, not looser.",
+    "detail": "Ideas and execution are kept apart. A trade is placed only inside agreed limits. When a limit is reached, we stop and understand why before we continue.",
     "points": [
       {
         "title": "Our own capital only",
-        "text": "We do not manage money for third parties, and we do not borrow others' risk."
+        "text": "We do not manage money for third parties."
       },
       {
         "title": "Rules for the exit",
-        "text": "When a position leaves is decided by rules, not by hope."
+        "text": "When a position closes is decided by rules, not by hope."
       },
       {
         "title": "A pause after losses",
-        "text": "When a stop point is reached, we step back and review before trading on."
+        "text": "When a stop is hit, we step back and review before trading on."
       }
     ],
     "video": "capital-discipline",
