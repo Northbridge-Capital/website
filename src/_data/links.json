@@ -1,15 +1,5 @@
 [
   {
-    "name": "LinkedIn",
-    "icon": "linkedin",
-    "href": "#"
-  },
-  {
-    "name": "Databricks datasets",
-    "icon": "databricks",
-    "href": "#"
-  },
-  {
     "name": "GitHub",
     "icon": "github",
     "href": "https://github.com/Northbridge-Capital"
