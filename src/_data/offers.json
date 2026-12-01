@@ -28,7 +28,7 @@
     "title": "Risk management",
     "desc": "Risk is built into how the portfolio is put together.",
     "icon": "vol",
-    "back": "Every position is sized as part of the whole portfolio, not on its own. A further layer of rules sits on top, so no single trade can hurt the firm.",
+    "back": "Every traded position is sized as part of the whole portfolio, not on its own, so no single trade can hurt the firm.",
     "video": "card4"
   }
 ]
