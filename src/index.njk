@@ -13,7 +13,7 @@ tags: sitemap
 
   <div class="hero-foot wrap g12">
     <h1 class="c c-1-7 in d2"><span class="ln b-044">Secure</span><span class="ln b-018">Tomorrow.</span></h1>
-    <p class="c c-8-13 bracketed in d3">Northbridge Capital is an independent proprietary trading firm. We are a small team of engineers, data scientists and economists, trading our own capital with research and systems we build ourselves.</p>
+    <p class="c c-8-13 bracketed in d3">Northbridge Capital is an independent proprietary trading firm, trading its own capital in public markets. We combine fundamental and quantitative research, and build the systems behind it ourselves.</p>
   </div>
 </section>
 
@@ -31,7 +31,7 @@ tags: sitemap
       <article class="c c-s3 offer" style="--n:{{ loop.index0 }}">
         <div class="flip">
           <div class="face front">
-            <div class="offer-top xs"><span>Capability</span><span class="tag">{{ loop.index | padStart }}</span></div>
+            <div class="offer-top xs"><span>Discipline</span><span class="tag">{{ loop.index | padStart }}</span></div>
             <h3>{{ o.title }}</h3>
             <p>{{ o.desc }}</p>
             {% include "icons/" + o.icon + ".svg" %}
@@ -61,10 +61,10 @@ tags: sitemap
     <div class="about">
       <video class="lazy-video" data-src="{{ 'who-we-are.mp4' | media }}" poster="{{ 'who-we-are-poster.jpg' | media }}" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
       <div class="about-in">
-        <p class="lead">A young firm that brings together programming, infrastructure, data engineering, data science, finance and economics.</p>
+        <p class="lead">An independent proprietary trading firm, founded by people from finance, data science and quantitative research.</p>
         <div class="glass">
-          <div class="glass-top xs caps"><span>One team</span></div>
-          <p class="glass-note">No departments and no hand-offs. The people who research an idea also build it, test it and run it, so good ideas move fast.</p>
+          <div class="glass-top xs caps"><span>How we are organised</span></div>
+          <p class="glass-note">Strategy teams propose positions. A central book combines them. Risk, independent of both, has the final say.</p>
         </div>
       </div>
     </div>
@@ -105,7 +105,7 @@ tags: sitemap
     <div class="g12 contact-grid">
       <div class="c c-1-7">
         <h2 class="opt b-044">Say hello.</h2>
-        <p class="intro">Counterparty, partner, or someone who wants to build with us? Write a few lines and we will get back to you.</p>
+        <p class="intro">We welcome messages from counterparties, partners and professionals. Write a few lines and we will get back to you.</p>
       </div>
       <form class="c c-7-13 form" method="post" action="{{ site.formAction }}" novalidate>
         <div class="field">

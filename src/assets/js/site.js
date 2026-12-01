@@ -82,7 +82,7 @@
           if (!response.ok) throw new Error('Formspree answered ' + response.status);
           form.classList.add('sent');
           label.textContent = 'Sent';
-          say('Thank you. We have your message and will get back to you.');
+          say('Thank you. Your message has been sent.');
         })
         .catch(() => {
           button.disabled = false;

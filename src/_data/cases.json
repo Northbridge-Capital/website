@@ -1,35 +1,35 @@
 [
   {
     "slug": "disciplined-strategy",
-    "title": "One book",
-    "desc": "Every strategy feeds one portfolio.",
+    "title": "Disciplined strategy",
+    "desc": "Strategies propose. The book decides.",
     "tags": [
-      "Portfolio",
-      "Execution"
+      "Targets",
+      "Netting"
     ],
-    "more": "Strategies state the positions they want, and a single book combines them. When two ideas disagree, we trade the difference once.",
+    "more": "Each strategy states the position it wants. One central book combines them, so the firm trades a single, considered position.",
     "video": "disciplined-strategy"
   },
   {
     "slug": "deep-research",
-    "title": "Tested, then traded",
-    "desc": "Out of sample, after costs, or not at all.",
+    "title": "Deep research",
+    "desc": "Tested on data it has never seen, after costs.",
     "tags": [
-      "Research",
-      "Testing"
+      "Testing",
+      "Versions"
     ],
-    "more": "A good backtest is where the work starts. An idea goes live only once it holds up on data it has never seen, with realistic costs deducted.",
+    "more": "A good backtest is where the work starts, not where it ends. An idea trades only once it holds up on new data, with realistic costs deducted.",
     "video": "deep-research"
   },
   {
     "slug": "capital-discipline",
-    "title": "Capital follows results",
-    "desc": "Each strategy earns its share.",
+    "title": "Capital discipline",
+    "desc": "Capital follows results, strategy by strategy.",
     "tags": [
       "Allocation",
-      "Results"
+      "Accountability"
     ],
-    "more": "Every strategy keeps its own record. Capital moves toward what works, and no single idea is allowed to dominate the book.",
+    "more": "Every strategy is measured on its own record. Capital moves toward what works, and no single approach is allowed to dominate.",
     "video": "capital-discipline"
   }
 ]
