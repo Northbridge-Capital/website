@@ -1,0 +1,17 @@
+[
+  {
+    "name": "GitHub",
+    "icon": "github",
+    "href": "https://github.com/Northbridge-Capital"
+  },
+  {
+    "name": "PyPI",
+    "icon": "pypi",
+    "href": "https://pypi.org/user/northbridgeops/"
+  },
+  {
+    "name": "YouTube",
+    "icon": "youtube",
+    "href": "https://www.youtube.com/@NorthbridgeTelevision"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "disciplined-strategy",
+    "title": "Systematic strategy",
+    "desc": "Strategies propose. The book decides.",
+    "tags": [
+      "Targets",
+      "Netting"
+    ],
+    "more": "Each strategy states the position it wants. One central book combines them, so the firm trades a single, considered position.",
+    "video": "disciplined-strategy"
+  },
+  {
+    "slug": "deep-research",
+    "title": "Deep research",
+    "desc": "Tested on data it has never seen, after costs.",
+    "tags": [
+      "Testing",
+      "Versions"
+    ],
+    "more": "A good backtest is where the work starts, not where it ends. An idea trades only once it holds up on new data, with realistic costs deducted.",
+    "video": "deep-research"
+  },
+  {
+    "slug": "capital-discipline",
+    "title": "Capital discipline",
+    "desc": "Capital follows results, strategy by strategy.",
+    "tags": [
+      "Allocation",
+      "Accountability"
+    ],
+    "more": "Every strategy is measured on its own record. Capital moves toward what works, and no single approach is allowed to dominate.",
+    "video": "capital-discipline"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "asymmetric-opportunities",
+    "title": "Asymmetric opportunities",
+    "desc": "Positions where the potential gain clearly outweighs the potential loss.",
+    "icon": "skew",
+    "back": "We look for prices that leave out a realistic outcome, then take a small, defined risk for exposure to it.",
+    "video": "card1"
+  },
+  {
+    "slug": "fundamental-analysis",
+    "title": "Fundamental analysis",
+    "desc": "What a business is worth, estimated systematically from fundamental data.",
+    "icon": "scan",
+    "back": "Our models process filings, accounts and industry data at scale, turning fundamentals into signals we can test against the market's price.",
+    "video": "card2"
+  },
+  {
+    "slug": "data-driven-insights",
+    "title": "Data-driven insights",
+    "desc": "A shared research platform for data, features and backtests.",
+    "icon": "fit",
+    "back": "Market and alternative data, shared features and a backtesting engine. Built in-house and used by every strategy.",
+    "video": "card3"
+  },
+  {
+    "slug": "disciplined-risk-management",
+    "title": "Risk management",
+    "desc": "Designed in from the start, not bolted on afterwards.",
+    "icon": "vol",
+    "back": "Risk shapes every trade before it is placed. Position sizes come from the portfolio as a whole, so our exposure is a choice, never an accident.",
+    "video": "card4"
+  }
+]

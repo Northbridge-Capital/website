@@ -1,0 +1,23 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }}
+
+> {{ site.description }}
+
+{{ site.legal }}
+
+## {{ sections.what.name }}
+{% for o in offers %}
+- {{ o.title }}: {{ o.desc }}
+{%- endfor %}
+
+## {{ sections.how.name }}
+{% for c in cases %}
+- {{ c.title }}: {{ c.desc }}
+{%- endfor %}
+
+## {{ sections.who.name }}
+
+Northbridge Capital is an independent proprietary trading firm. It trades its own capital only.
