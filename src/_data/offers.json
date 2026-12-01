@@ -26,9 +26,9 @@
   {
     "slug": "disciplined-risk-management",
     "title": "Risk management",
-    "desc": "Risk is built into how the portfolio is put together.",
+    "desc": "Designed in from the start, not bolted on afterwards.",
     "icon": "vol",
-    "back": "Every traded position is sized as part of the whole portfolio, not on its own, so no single trade can hurt the firm.",
+    "back": "Risk shapes every trade before it is placed. Position sizes come from the portfolio as a whole, so our exposure is a choice, never an accident.",
     "video": "card4"
   }
 ]
