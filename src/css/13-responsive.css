@@ -10,7 +10,8 @@
   .navlinks,.vert{display:none}
   .topbar{grid-template-columns:1fr auto}
   .g12>.c{grid-column:1/-1 !important}
-  .offers>.c{grid-column:span 6 !important}
+  .people>.c,.offers>.c{grid-column:span 6 !important}
+  .people{row-gap:32px}
   .hero-foot{row-gap:16px}
   .contact h2{margin-bottom:24px}
   .about{aspect-ratio:auto;min-height:560px}
@@ -30,5 +31,7 @@
 @media (max-width:480px){
   .brand{font-size:18px;gap:10px}
   .topbar{gap:12px}
+  .person .name{font-size:18px}
+  .ph{font-size:48px}
 }
 @media (max-width:360px){.brand-div,.brand-sym{display:none}}

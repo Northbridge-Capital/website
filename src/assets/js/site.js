@@ -23,7 +23,7 @@
   /* Things rise into place the first time they scroll into view.
         The CSS hides them (only when the page has the .js class and the visitor allows motion);
         this adds .seen so the CSS can animate them in. */
-  const items = document.querySelectorAll('.case, .offer, .h2, .contact h2, .about, .foot .word');
+  const items = document.querySelectorAll('.person, .case, .offer, .h2, .contact h2, .about, .foot .word');
   const reveal = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
@@ -94,7 +94,7 @@
   }
 
   /* Cards: the "What we do" cards flip over (their video plays only while the back is showing),
-        and closes again when the mouse leaves the card.
+        and the team cards expand to show a bio (the whole card is the click target). With a mouse, both close again when it leaves the card.
         The hidden side is made inert so keyboard users cannot Tab into it. */
   document.querySelectorAll('.offer').forEach((card) => {
     const front = card.querySelector('.front');
@@ -127,6 +127,21 @@
     if (matchMedia('(hover: none)').matches) card.addEventListener('click', toggle);   // touch: the whole card is the target
     else button.addEventListener('click', toggle);                                    // mouse and keyboard: hover opens it, Enter on the + button too
     card.addEventListener('focusout', (event) => { if (!card.contains(event.relatedTarget)) set(false); });
+  });
+
+  document.querySelectorAll('.person').forEach((person) => {
+    const button = person.querySelector('.more-btn');   // the + circle is a hint, and the keyboard way in
+    const bio = person.querySelector('.bio');
+    const set = (open) => {
+      person.classList.toggle('open', open);
+      button.setAttribute('aria-expanded', open);
+      setInert(bio, !open);
+    };
+    person.addEventListener('click', (event) => {       // a click anywhere on the card (the button's click bubbles up too)
+      if (event.target.closest('a')) return;            // links inside the bio keep working
+      set(!person.classList.contains('open'));
+    });
+    closeOnMouseLeave(person, () => set(false));
   });
 
   /* The volatility-surface icon on the risk card is a flat grid that rises into its hills while the card is hovered, from the front
