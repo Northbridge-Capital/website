@@ -27,6 +27,7 @@
 <link rel="stylesheet" href="/assets/css/styles.css?v={{ cssBundle.hash }}">
 </head>
 <body>
+<script>/* The page is drawn at 85% (CSS zoom). Chromium shrinks screen-height units with it, so the hero divides by the scale to fill the screen; WebKit (every iPhone browser, and Safari) already leaves them at full size. Measure which, before the hero is drawn. */(()=>{const t=document.createElement("div");t.style.cssText="position:absolute;visibility:hidden;width:0;height:100vh";document.body.appendChild(t);if(t.offsetHeight>innerHeight*1.05)document.documentElement.classList.add("vh-unscaled");t.remove()})()</script>
 <a class="skip" href="#main">Skip to content</a>
 
 {% include "partials/header.njk" %}
