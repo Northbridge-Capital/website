@@ -25,7 +25,7 @@
   },
   {
     "slug": "disciplined-risk-management",
-    "title": "Disciplined risk management",
+    "title": "Risk management",
     "desc": "Two layers: unified portfolio construction, with expert rules on top.",
     "icon": "vol",
     "back": "One portfolio construction layer sizes every position against risk, correlation and costs. A second layer of expert-defined rules sits on top and can cap or override it.",
