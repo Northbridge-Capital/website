@@ -123,8 +123,10 @@
       card.classList.toggle('open', open);
       button.setAttribute('aria-expanded', open);
     };
-    card.addEventListener('click', () => set(!card.classList.contains('open')));   // the button's click bubbles up to here too
-    closeOnMouseLeave(card, () => set(false));
+    const toggle = () => set(!card.classList.contains('open'));
+    if (matchMedia('(hover: none)').matches) card.addEventListener('click', toggle);   // touch: the whole card is the target
+    else button.addEventListener('click', toggle);                                    // mouse and keyboard: hover opens it, Enter on the + button too
+    card.addEventListener('focusout', (event) => { if (!card.contains(event.relatedTarget)) set(false); });
   });
 
   /* The volatility-surface icon on the risk card is a flat grid that rises into its hills while the card is hovered, from the front
