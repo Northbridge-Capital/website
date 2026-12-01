@@ -9,26 +9,26 @@
   },
   {
     "slug": "fundamental-analysis",
-    "title": "Fundamental analysis",
-    "desc": "Company-level research into what a business is actually worth.",
+    "title": "Fundamental research",
+    "desc": "What a business is worth, worked out from the source.",
     "icon": "scan",
-    "back": "We read the filings, model the economics of the business and compare our estimate of value with the market's price.",
+    "back": "We read the filings, model the economics and compare our estimate of value with the market's price.",
     "video": "card2"
   },
   {
     "slug": "data-driven-insights",
-    "title": "Data-driven insights",
-    "desc": "A shared research platform for data, features and backtests.",
+    "title": "Quantitative research",
+    "desc": "Data science on top of infrastructure we build ourselves.",
     "icon": "fit",
-    "back": "Market and alternative data, shared features and a backtesting engine. Built in-house and used by every strategy.",
+    "back": "We write our own data pipelines, research tools and backtesting engine. The people who model the data also build the systems it runs on.",
     "video": "card3"
   },
   {
     "slug": "disciplined-risk-management",
-    "title": "Disciplined risk management",
-    "desc": "An independent risk function with hard limits and a veto.",
+    "title": "Risk management",
+    "desc": "Hard limits, written into the system.",
     "icon": "vol",
-    "back": "Risk is independent of the strategies. Hard limits are set in advance and apply to every position and to the firm as a whole.",
+    "back": "Position sizes and loss limits are set before a trade and enforced in code, for every position and for the firm as a whole.",
     "video": "card4"
   }
 ]
