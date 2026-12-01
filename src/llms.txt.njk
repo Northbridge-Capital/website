@@ -10,12 +10,12 @@ eleventyExcludeFromCollections: true
 
 ## {{ sections.what.name }}
 {% for o in offers %}
-- [{{ o.title }}]({{ site.url }}/{{ sections.what.path }}/{{ o.slug }}/): {{ o.desc }}
+- {{ o.title }}: {{ o.desc }}
 {%- endfor %}
 
 ## {{ sections.how.name }}
 {% for c in cases %}
-- [{{ c.title }}]({{ site.url }}/{{ sections.how.path }}/{{ c.slug }}/): {{ c.desc }}
+- {{ c.title }}: {{ c.desc }}
 {%- endfor %}
 
 ## {{ sections.who.name }}

@@ -5,23 +5,7 @@
     "desc": "Positions where the potential gain clearly outweighs the potential loss.",
     "icon": "skew",
     "back": "We look for prices that leave out a realistic outcome, then take a small, defined risk for exposure to it.",
-    "video": "card1",
-    "intro": "An asymmetric trade risks little to make a lot. These trades appear when a market prices only the expected outcome and ignores one that is less likely but entirely plausible.",
-    "detail": "They are rare, so most of the work is screening and waiting. The cost of being wrong is fixed before entry, which lets us hold a position long enough for the outcome to play out.",
-    "points": [
-      {
-        "title": "Loss fixed at entry",
-        "text": "The maximum loss is known before a position is opened, not discovered later."
-      },
-      {
-        "title": "Payoff, not prediction",
-        "text": "We don't need to be right most of the time, only to be paid well when we are."
-      },
-      {
-        "title": "Selective by design",
-        "text": "Most candidates fail the screen. Passing on a trade costs nothing."
-      }
-    ]
+    "video": "card1"
   },
   {
     "slug": "fundamental-analysis",
@@ -29,23 +13,7 @@
     "desc": "Company-level research into what a business is actually worth.",
     "icon": "scan",
     "back": "We read the filings, model the economics of the business and compare our estimate of value with the market's price.",
-    "video": "card2",
-    "intro": "Price is what the market currently believes. Value is what the business will actually earn. Fundamental work measures the gap between the two.",
-    "detail": "Our models are built from primary sources: annual reports, accounts and industry data. Each view ends as a short written case that states what we expect, by when, and what would prove us wrong.",
-    "points": [
-      {
-        "title": "Primary sources",
-        "text": "Filings and raw data come before broker notes and other summaries."
-      },
-      {
-        "title": "A falsifiable case",
-        "text": "Every view states in advance what would prove it wrong."
-      },
-      {
-        "title": "Catalysts and timing",
-        "text": "We name what should close the gap between price and value, and when."
-      }
-    ]
+    "video": "card2"
   },
   {
     "slug": "data-driven-insights",
@@ -53,46 +21,14 @@
     "desc": "A shared research platform for data, features and backtests.",
     "icon": "fit",
     "back": "Market and alternative data, shared features and a backtesting engine. Built in-house and used by every strategy.",
-    "video": "card3",
-    "intro": "Every strategy works from the same data and the same definitions. When one team says “high volatility”, it means exactly what every other team means.",
-    "detail": "Common features such as market regimes are computed once, centrally. Strategies then test against identical history, so results can be compared and no edge is an artefact of one team's data.",
-    "points": [
-      {
-        "title": "One source of truth",
-        "text": "Data is cleaned and stored once, then shared across all strategies."
-      },
-      {
-        "title": "Shared definitions",
-        "text": "Regime and risk features are computed centrally, not reinvented by each team."
-      },
-      {
-        "title": "Comparable results",
-        "text": "Every backtest runs on the same history, costs and assumptions."
-      }
-    ]
+    "video": "card3"
   },
   {
     "slug": "disciplined-risk-management",
     "title": "Disciplined risk management",
     "desc": "An independent risk function with hard limits and a veto.",
     "icon": "vol",
-    "back": "Risk sits outside the strategies. It sets hard limits, can block any trade and can halt trading altogether.",
-    "video": "card4",
-    "intro": "The people who propose trades are not the people who approve them. Risk oversight is independent of every strategy and has the final say before anything is executed.",
-    "detail": "Hard limits apply to individual positions and to the firm as a whole. In a market-wide stress event, risk can override the book, and every override is logged and reviewed afterwards.",
-    "points": [
-      {
-        "title": "Hard limits",
-        "text": "Limits are enforced automatically, not negotiated trade by trade."
-      },
-      {
-        "title": "A veto and a kill switch",
-        "text": "Risk can stop a single order or halt all trading."
-      },
-      {
-        "title": "Logged overrides",
-        "text": "Every intervention is recorded with its reason, then reviewed."
-      }
-    ]
+    "back": "Risk is independent of the strategies. Hard limits are set in advance and apply to every position and to the firm as a whole.",
+    "video": "card4"
   }
 ]

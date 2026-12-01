@@ -13,11 +13,10 @@ You edit the files in `src/`. A build step (`npm run build`) turns them into the
 ```
 src/
   index.njk                 the home page
-  detail.njk                the one template for every inner page ("What we do" and "How we work")
   404.njk                   the "page not found" page
   llms.txt.njk, sitemap.njk, robots.njk   the files for AI assistants and search engines
   _data/                    the content: site.json, sections.json (section names and folders),
-                            offers.json, cases.json, links.json (the inner pages are built from offers and cases in eleventy.config.js)
+                            offers.json, cases.json, links.json
   _includes/
     layouts/base.njk        the shared page frame (head tags, skip link, scripts)
     partials/               header.njk and footer.njk
@@ -31,7 +30,7 @@ eleventy.config.js          build settings
 ### The styles (`src/css/`)
 
 The numbered files are joined in order into one file, `/assets/css/styles.css`, so the order matters.
-`00-fonts`, `01-base` (colours, spacing, layout grid, type, section tones), `02-buttons`, `03-header`, `04-hero`, `05-media` (photo and video placeholders), `06-offers` (flip cards and icons), `07-about`, `08-cases`, `09-contact` (form), `10-footer`, `11-pages` (inner pages), `12-motion` (all animations), `13-responsive` (small screens), `14-reduced-motion` (visitors who prefer less motion), `15-transitions` (the cross-fade between pages).
+`00-fonts`, `01-base` (colours, spacing, layout grid, type, section tones), `02-buttons`, `03-header`, `04-hero`, `05-media` (photo and video placeholders), `06-offers` (flip cards and icons), `07-about`, `08-cases`, `09-contact` (form), `10-footer`, `12-motion` (all animations), `13-responsive` (small screens), `14-reduced-motion` (visitors who prefer less motion), `15-transitions` (the cross-fade between pages).
 
 ## Working on the site
 
@@ -45,9 +44,9 @@ npm run build   # builds the finished site into _site/
 
 ## Editing guide
 
-- **Change text on a card or an inner page:** edit the JSON files in `src/_data/` (`offers.json` and `cases.json` hold each page's `desc`, `intro`, `detail` and three `points`; offers also have a card `back`, and cases have two glass `notes` shown over the feature video). The home page and the inner pages update together.
-- **Add a "What we do" or "How we work" page:** add an entry to `src/_data/offers.json` or `cases.json` (the `slug` becomes the address). The page, its link, its "next" link and its place in the sitemap are created automatically. A new "What we do" entry also needs an icon name that matches a file in `src/_includes/icons/`.
-- **Rename a section or change its folder:** edit `src/_data/sections.json`. The header, headings, breadcrumbs and page addresses follow. The keys (`what`, `who`, `how`) are also the `id` of each section on the home page, so keep them in step.
+- **Change text on a card:** edit `src/_data/offers.json` (the "What we do" flip cards: `desc` on the front, `back` on the back) or `cases.json` (the "How we work" cards: `desc` and two `tags`).
+- **Detail pages:** The site is a single page for now. The seven inner pages ("What we do" ×4, "How we work" ×3, each with an overview, three points and notes) are kept on the `detail-pages` branch, which is one commit on top of `redesign`. To bring them back, merge that branch. The wide and feature videos they use are still in `src/assets/media/cards/`.
+- **Rename a section:** edit `src/_data/sections.json`. The header and headings follow. The keys (`what`, `who`, `how`) are also the `id` of each section on the home page, so keep them in step.
 - **Change the header or footer:** edit `src/_includes/partials/`. It changes everywhere.
 - **Footer links** (LinkedIn, Databricks datasets, GitHub, YouTube) are in `src/_data/links.json`; every `href` is still `#`, so put the real addresses there. Their small logos are in `src/_includes/icons/social-*.svg`. The logos are the official brand marks (taken from the Simple Icons set); check each company's brand guidelines before launch.
 - **The frame around "What we do"** is an illustration, not a border: topographic contour lines (`src/assets/img/contours.svg`, drawn from a made-up height map) curve in from two opposite corners behind the content (`.s-contour` in `01-base.css`). Add the class to another section to frame it the same way. The same section's heading types itself out with a blinking cursor when it scrolls into view (the `data-type` attribute, typed by `site.js`).
@@ -66,7 +65,7 @@ npm run build   # builds the finished site into _site/
   - `who-we-are.mp4`: the wide feature video in "Who we are" (graded like the hero).
   How the clips were prepared (not in the repo): cut to length, cropped to the box (portrait for cards, 21:9 for feature videos, 16:9 for the rest), converted to black and white with `eq=gamma=1.05` and `curves=all='0/0 0.22/0.17 0.5/0.5 0.8/0.86 1/1'` in ffmpeg (the hero adds a gamma per source clip so they share one brightness), and encoded as H.264 (`-crf 26` to `32`, 24 fps, no audio). Clips meant to loop end in a one-second cross-fade back into their start.
   Only the hero loads straight away. The others load shortly before they are needed, and the hero and the "Who we are" video pause while off screen. Visitors who prefer less motion see the still posters.
-- **Placeholders:** the other photos and videos are placeholders (`.slot`, `.slot-photo`, `.slot-video`; the label says what goes there). The card backs and inner pages hold a first draft of real copy to be checked for truth. Replace a slot with an `<img>` or a muted, looping `<video>` when the media is chosen.
+- **Placeholders:** the other photos and videos are placeholders (`.slot`, `.slot-photo`, `.slot-video`; the label says what goes there). The card texts are a first draft to be checked for truth. Replace a slot with an `<img>` or a muted, looping `<video>` when the media is chosen.
 - The contact form sends to Formspree (the address is in `src/_data/site.json`).
 - The share image and icons are in `src/assets/img/`.
 - The site targets current browsers (the last two years of Chrome, Edge, Firefox and Safari), so there are no fallbacks for older ones. The one exception is scroll-linked animation (the hero's parallax and the lift of "What we do"), which Firefox does not support yet: it simply does not move there.
