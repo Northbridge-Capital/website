@@ -25,7 +25,7 @@
 .offer .back-in p{color:rgba(255,255,255,.8);line-height:1.45;font-size:15px}
 .back-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:6px}
 .more{font-weight:500;padding-bottom:2px;border-bottom:1px solid rgba(255,255,255,.5)}
-.flip-btn,.flip-back{font:inherit;cursor:pointer;background:transparent;transition:background-color .3s ease,color .3s ease,transform .5s var(--ease)}
+.flip-btn,.flip-back,.more-btn{font:inherit;cursor:pointer;background:transparent;transition:background-color .3s ease,color .3s ease,transform .5s var(--ease)}
 .flip-btn{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:36px;height:36px;padding:0;border:1px solid var(--line-strong);border-radius:50%;color:var(--ink)}
 .flip-btn svg{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
 @media (hover:hover){.offer:hover .flip-btn{background:var(--ink);color:#fff}}

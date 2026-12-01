@@ -13,3 +13,5 @@
 /* the hero shows its still first frame at once and the video fades in over it when it starts playing, so there is no jump */
 .js .hero-video{opacity:0;transition:opacity 1.4s ease}
 .js .hero-video.is-playing{opacity:1}
+.ph.slot{position:relative;inset:auto;overflow:hidden}
+.ph.slot::after{left:10px;top:10px;font-size:10px;padding:3px 7px}

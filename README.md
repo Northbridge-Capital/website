@@ -87,7 +87,3 @@ git push origin main
 ```
 
 After a later change to the full site, move the tag to the new state (`git tag -f redesign-live`, then `git push -f origin redesign-live`) so that switching forward brings back the latest version.
-
-### The team section
-
-The team cards (names, roles, bios and portraits) are not on the site yet. They are kept on the `people-section` branch (draft pull request #5, with `src/_data/people.json`, the markup in `src/index.njk`, the styles and the card script). To bring them back, merge that branch or copy those pieces over.

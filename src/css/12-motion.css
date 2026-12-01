@@ -21,6 +21,8 @@
   /* things rise into place once, as they scroll into view (the .seen class is added by site.js) */
   .js .h2:not(.seen),.js .contact h2:not(.seen){opacity:0;transform:translateY(28px)}
   .js .h2,.js .contact h2{transition:opacity .9s ease,transform 1s var(--ease-out)}
+  .js .person:not(.seen){opacity:0}
+  .js .person.seen{animation:up .8s var(--ease-out) backwards;animation-delay:calc(var(--n) * 80ms)}
   .js .case{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s var(--ease-out);transition-delay:calc(var(--n) * 110ms)}
   .js .case.seen{opacity:1;transform:none}
   /* offer cards: staggered fade-up, then leave the hover effects alone */
