@@ -12,6 +12,7 @@
   .g12>.c{grid-column:1/-1 !important}
   .offers>.c{grid-column:span 6 !important}
   .hero-foot{row-gap:16px}
+  .hero-foot .bracketed{margin-inline:14px}   /* full width here, so pull the text in by the brackets' 7px gap + 7px width: they then sit on the page margin instead of hanging past it (Safari on iPhone cut them off) */
   .contact h2{margin-bottom:24px}
   .about{aspect-ratio:auto;min-height:560px}
   .about-in{position:relative;inset:auto;min-height:560px;flex-direction:column;align-items:flex-start;justify-content:flex-end}
