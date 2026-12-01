@@ -10,9 +10,9 @@
   {
     "slug": "fundamental-analysis",
     "title": "Fundamental analysis",
-    "desc": "Company-level research into what a business is actually worth.",
+    "desc": "What a business is worth, estimated systematically from fundamental data.",
     "icon": "scan",
-    "back": "We read the filings, model the economics of the business and compare our estimate of value with the market's price.",
+    "back": "Our models process filings, accounts and industry data at scale, turning fundamentals into signals we can test against the market's price.",
     "video": "card2"
   },
   {
@@ -26,9 +26,9 @@
   {
     "slug": "disciplined-risk-management",
     "title": "Disciplined risk management",
-    "desc": "An independent risk function with hard limits and a veto.",
+    "desc": "Two layers: unified portfolio construction, with expert rules on top.",
     "icon": "vol",
-    "back": "Risk is independent of the strategies. Hard limits are set in advance and apply to every position and to the firm as a whole.",
+    "back": "One portfolio construction layer sizes every position against risk, correlation and costs. A second layer of expert-defined rules sits on top and can cap or override it.",
     "video": "card4"
   }
 ]
