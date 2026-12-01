@@ -7,6 +7,7 @@
       "Targets",
       "Netting"
     ],
+    "more": "Each strategy states the position it wants. One central book combines them, so the firm trades a single, considered position.",
     "video": "disciplined-strategy"
   },
   {
@@ -17,6 +18,7 @@
       "Testing",
       "Versions"
     ],
+    "more": "A good backtest is where the work starts, not where it ends. An idea trades only once it holds up on new data, with realistic costs deducted.",
     "video": "deep-research"
   },
   {
@@ -27,6 +29,7 @@
       "Allocation",
       "Accountability"
     ],
+    "more": "Every strategy is measured on its own record. Capital moves toward what works, and no single approach is allowed to dominate.",
     "video": "capital-discipline"
   }
 ]

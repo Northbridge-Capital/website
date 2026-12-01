@@ -117,6 +117,16 @@
     closeOnMouseLeave(card, () => set(false));
   });
 
+  document.querySelectorAll('div.case').forEach((card) => {
+    const button = card.querySelector('.case-toggle');
+    const set = (open) => {
+      card.classList.toggle('open', open);
+      button.setAttribute('aria-expanded', open);
+    };
+    card.addEventListener('click', () => set(!card.classList.contains('open')));   // the button's click bubbles up to here too
+    closeOnMouseLeave(card, () => set(false));
+  });
+
   /* The volatility-surface icon on the risk card is a flat grid that rises into its hills while the card is hovered, from the front
         to the back. Un-hovering lowers it again. Each mesh cell has its flat shape in d and its risen shape in data-to (same number of
         points), and its flat and risen shade in data-g. The morph is done here, not in CSS, because Safari cannot animate the CSS

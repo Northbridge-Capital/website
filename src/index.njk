@@ -85,10 +85,12 @@ tags: sitemap
         {%- else %}
         <div class="slot slot-video" data-label="Video · card, portrait loop" aria-hidden="true"></div>
         {%- endif %}
+        <button class="goc case-toggle" type="button" aria-expanded="false" aria-label="More about {{ c.title | lower }}"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10"/></svg></button>
         <div class="glass">
           <div class="glass-top xs"><span>Principle</span><span>{{ loop.index | padStart }}</span></div>
           <h3>{{ c.title }}</h3>
           <p>{{ c.desc }}</p>
+          <div class="case-more"><div><p>{{ c.more }}</p></div></div>
           <div class="glass-tags xs"><span>{{ c.tags[0] }}</span><span>{{ c.tags[1] }}</span></div>
         </div>
       </div>

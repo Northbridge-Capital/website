@@ -1,4 +1,4 @@
-/* ---------- How we work: photo cards that link to their own page ---------- */
+/* ---------- How we work: photo cards with a glass panel that opens ---------- */
 .case{display:block;position:relative;overflow:hidden;border-radius:var(--radius);background:#000;height:clamp(460px,42vw,640px)}
 .case::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.55));pointer-events:none}
 .goc{position:absolute;top:16px;right:16px;z-index:2;display:grid;place-items:center;width:36px;height:36px;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:rgba(0,0,0,.35);color:#fff;transition:background-color .3s ease,color .3s ease,transform .5s var(--ease)}
@@ -10,3 +10,14 @@
 @media (hover:hover){.case:hover>.slot,.case:hover>.lazy-video{transform:scale(1.05)}}
 @media (hover:hover){.case:hover .glass{transform:translateY(-6px);border-color:rgba(255,255,255,.42);background-color:rgba(18,18,18,.52)}}
 @media (hover:hover){.case:hover .glass-top{background-size:100% 1px}}
+
+/* the glass panel opens upward to show two more sentences: on hover with a mouse, and with a tap or the + button elsewhere */
+div.case{cursor:pointer}
+.case-toggle{padding:0;font:inherit;cursor:pointer}
+.case-toggle svg{display:block;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round}
+.case.open .case-toggle{background:#fff;color:var(--ink);transform:rotate(45deg)}
+.case-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.case-more>div{min-height:0;overflow:hidden}
+.case .glass .case-more p{min-height:0;margin-top:0;padding-top:4px}
+.case.open .case-more{grid-template-rows:1fr}
+@media (hover:hover){.case:hover .case-more{grid-template-rows:1fr}}
