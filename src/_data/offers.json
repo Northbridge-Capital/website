@@ -26,9 +26,9 @@
   {
     "slug": "disciplined-risk-management",
     "title": "Risk management",
-    "desc": "Two layers: unified portfolio construction, with expert rules on top.",
+    "desc": "Risk is built into how the portfolio is put together.",
     "icon": "vol",
-    "back": "One portfolio construction layer sizes every position against risk, correlation and costs. A second layer of expert-defined rules sits on top and can cap or override it.",
+    "back": "Every position is sized as part of the whole portfolio, not on its own. A further layer of rules sits on top, so no single trade can hurt the firm.",
     "video": "card4"
   }
 ]
