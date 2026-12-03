@@ -33,3 +33,9 @@
   .topbar{gap:12px}
 }
 @media (max-width:360px){.brand-div,.brand-sym{display:none}}
+
+/* touch screens: the header links get a 44px-tall target on screen (52px x the 0.85 page scale). The logo grows only its invisible tap area */
+@media (hover:none){
+  .topbar .btn-sm{min-height:52px}
+  .brand{padding-block:14px;margin-block:-14px}
+}

@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#0B0B0B">
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<script>document.documentElement.classList.add("js")</script>
+<script>/* .js lets the CSS hide sections until site.js reveals them as they scroll in. If site.js fails, errors or has not run after 4 s, drop the class so the whole page simply shows. */document.documentElement.classList.add("js");window.siteFailed=()=>document.documentElement.classList.remove("js");setTimeout(()=>{if(!window.siteReady)siteFailed()},4000)</script>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/styles.css?v={{ cssBundle.hash }}">
 </head>
@@ -33,6 +33,6 @@
 {% include "partials/header.njk" %}
 {{ content | safe }}
 {% include "partials/footer.njk" %}
-<script src="/assets/js/site.js?v={{ jsHash }}" defer></script>
+<script src="/assets/js/site.js?v={{ jsHash }}" defer onerror="siteFailed()"></script>
 </body>
 </html>
