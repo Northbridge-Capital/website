@@ -6,7 +6,8 @@ tags: sitemap
 <!-- HERO -->
 <section id="top" class="hero">
   <img class="hero-poster" src="{{ 'hero-poster.jpg' | media }}" alt="" width="1920" height="1080" fetchpriority="high">
-  <video class="hero-video" src="{{ 'hero.mp4' | media }}" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" data-wide="{{ 'hero.mp4' | media }}" data-tall="{{ 'hero-portrait.mp4' | media }}"></video>
+ <script>/* Pick the film here, as the page is read, so it starts loading at once. Phones only ever show its middle strip, so they get just that strip; visitors who prefer less motion get the still poster and no download. (WebKit ignores media on <source>, so this cannot be done in HTML.) */(()=>{const v=document.currentScript.previousElementSibling;if(!matchMedia("(prefers-reduced-motion: reduce)").matches)v.src=matchMedia("(max-aspect-ratio: 5/8)").matches?v.dataset.tall:v.dataset.wide})()</script>
   <div class="hero-shade"></div>
 
   <div class="vert xs" aria-hidden="true"><span>Scroll to explore</span><svg viewBox="0 0 12 20"><path d="M6 1v17M1.5 13.5L6 18l4.5-4.5"/></svg></div>

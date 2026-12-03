@@ -18,7 +18,7 @@
     if (video.dataset.src) { video.src = video.dataset.src; delete video.dataset.src; }
     video.play().catch(() => {});
   };
-  if (calm) document.querySelectorAll('video').forEach((video) => { video.removeAttribute('autoplay'); video.removeAttribute('src'); video.load(); }); // drops the download, the poster stays
+  if (calm) document.querySelectorAll('video').forEach((video) => { video.removeAttribute('autoplay'); video.removeAttribute('src'); video.querySelectorAll('source').forEach((source) => source.remove()); video.load(); }); // drops the download, the poster stays
 
   /* Things rise into place the first time they scroll into view.
         The CSS hides them (only when the page has the .js class and the visitor allows motion);
@@ -194,4 +194,6 @@
       setTimeout(type, 250, 1);
     }, { rootMargin: '0px 0px -25% 0px', threshold: 1 }).observe(heading);
   });
+
+  window.siteReady = true; // tells the safety net in the page head that the reveals are wired up
 })();
