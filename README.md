@@ -4,6 +4,16 @@ Website for Northbridge Capital, built with [Eleventy](https://www.11ty.dev/) (a
 
 Live site: https://northbridge-capital.com/
 
+## For agents
+
+- **Provides:** Northbridge Capital's public website (northbridge-capital.com): an Eleventy
+  static site published to GitHub Pages on every push to `main`, including the `llms.txt` file
+  for AI assistants.
+- **Concepts:** pages and partials, the content files in `src/_data/`, sections, offers and
+  cases, the numbered style files, the coming-soon page.
+- **Entry points:** `src/_data/` (the content), `src/index.njk` (the home page),
+  `eleventy.config.js` (the build) and the editing guide below.
+
 ## How it works
 
 You edit the files in `src/`. A build step (`npm run build`) turns them into the finished site in `_site/`, and that is what gets published. The header, footer and the cards are written once and reused on every page.
