@@ -1,0 +1,27 @@
+# Checks every pull request: the file hooks in .pre-commit-config.yaml and a full build.
+# Publishing stays in static.yml, which runs only on main.
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build the site
+        run: npm run build
+      - uses: astral-sh/setup-uv@v6
+      - name: File checks
+        run: uvx pre-commit run --all-files --show-diff-on-failure

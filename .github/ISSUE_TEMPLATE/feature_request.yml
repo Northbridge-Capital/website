@@ -1,0 +1,11 @@
+name: Feature request
+description: Propose a change to the website
+labels: [enhancement]
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: Change
+      description: What should change, and why.
+    validations:
+      required: true

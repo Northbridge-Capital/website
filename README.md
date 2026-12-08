@@ -14,6 +14,22 @@ Live site: https://northbridge-capital.com/
 - **Entry points:** `src/_data/` (the content), `src/index.njk` (the home page),
   `eleventy.config.js` (the build) and the editing guide below.
 
+## Setup
+
+You need [Node.js](https://nodejs.org/) (version 20 or newer).
+
+```bash
+npm install     # once, to download Eleventy
+npm start       # builds the site and opens a local preview that refreshes when you save
+npm run build   # builds the finished site into _site/
+```
+
+## Agent skills
+
+This repository is public, so it commits no agent skills: Northbridge's shared skills
+(`northbridge-skills`) are private. Agents start from the For agents section above and
+`CONTRIBUTING.md`.
+
 ## How it works
 
 You edit the files in `src/`. A build step (`npm run build`) turns them into the finished site in `_site/`, and that is what gets published. The header, footer and the cards are written once and reused on every page.
@@ -41,16 +57,6 @@ eleventy.config.js          build settings
 
 The numbered files are joined in order into one file, `/assets/css/styles.css`, so the order matters.
 `00-fonts`, `01-base` (colours, spacing, layout grid, type, section tones), `02-buttons`, `03-header`, `04-hero`, `05-media` (photo and video placeholders), `06-offers` (flip cards and icons), `07-about`, `08-cases`, `09-contact` (form), `10-footer`, `12-motion` (all animations), `13-responsive` (small screens), `14-reduced-motion` (visitors who prefer less motion), `15-transitions` (the cross-fade between pages).
-
-## Working on the site
-
-You need [Node.js](https://nodejs.org/) (version 20 or newer).
-
-```bash
-npm install     # once, to download Eleventy
-npm start       # builds the site and opens a local preview that refreshes when you save
-npm run build   # builds the finished site into _site/
-```
 
 ## Editing guide
 
