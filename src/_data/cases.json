@@ -7,8 +7,35 @@
       "Targets",
       "Netting"
     ],
+    "intro": "Each strategy team sends one thing: the position it wants to hold. Turning those targets into trades is handled centrally, the same way for every team.",
+    "detail": "Portfolio construction adds up the targets for each instrument, applies limits and trading costs, and sets one firm-wide position. Execution then trades only the difference between that target and what we already hold.",
+    "points": [
+      {
+        "title": "Targets, not orders",
+        "text": "Strategies state what they want to hold. Execution is a separate job."
+      },
+      {
+        "title": "One net position",
+        "text": "Opposing views from two strategies offset before anything is traded."
+      },
+      {
+        "title": "Only the difference",
+        "text": "We trade the gap between target and holding, which keeps costs down."
+      }
+    ],
     "more": "Each strategy states the position it wants. One central book combines them, so the firm trades a single, considered position.",
-    "video": "disciplined-strategy"
+    "video": "disciplined-strategy",
+    "feature": "disciplined-strategy-feature",
+    "notes": [
+      {
+        "label": "Our rule",
+        "text": "Netting is arithmetic, not a decision."
+      },
+      {
+        "label": "Our saving",
+        "text": "When two strategies disagree, we trade the difference once, not both sides."
+      }
+    ]
   },
   {
     "slug": "deep-research",
@@ -18,8 +45,35 @@
       "Testing",
       "Versions"
     ],
+    "intro": "A good-looking backtest is a starting point, not a result. Before anything trades, it has to work on data it was never fitted to, with realistic costs deducted.",
+    "detail": "Filters that refine a signal face the same test: they must beat the raw signal on risk-adjusted returns. Any change to a model creates a new version with a fresh track record, so past results always describe the model that produced them.",
+    "points": [
+      {
+        "title": "Out of sample",
+        "text": "Results must hold on data the model has never seen."
+      },
+      {
+        "title": "After costs",
+        "text": "Commissions, spreads and market impact are deducted before we judge."
+      },
+      {
+        "title": "Versioned models",
+        "text": "Every change starts a new version with its own history."
+      }
+    ],
     "more": "A good backtest is where the work starts, not where it ends. An idea trades only once it holds up on new data, with realistic costs deducted.",
-    "video": "deep-research"
+    "video": "deep-research",
+    "feature": "deep-research-feature",
+    "notes": [
+      {
+        "label": "Our test",
+        "text": "A filter can shrink a position, never enlarge it."
+      },
+      {
+        "label": "Our record",
+        "text": "Change the model, and its track record starts again."
+      }
+    ]
   },
   {
     "slug": "capital-discipline",
@@ -29,7 +83,34 @@
       "Allocation",
       "Accountability"
     ],
+    "intro": "Each strategy is credited as if it had traded alone. That gives every team a clean record, even though the firm trades one combined book.",
+    "detail": "Capital weights are reviewed on a fixed schedule and lean toward equal risk across strategies, so no single approach dominates. Every position is logged at each stage, from raw signal to final target, so any decision can be traced.",
+    "points": [
+      {
+        "title": "Separate track records",
+        "text": "Each strategy's results are measured on their own."
+      },
+      {
+        "title": "Balanced risk",
+        "text": "Weights lean toward equal risk across strategies."
+      },
+      {
+        "title": "A full audit trail",
+        "text": "Raw size, adjusted size and final target are logged for every position."
+      }
+    ],
     "more": "Every strategy is measured on its own record. Capital moves toward what works, and no single approach is allowed to dominate.",
-    "video": "capital-discipline"
+    "video": "capital-discipline",
+    "feature": "capital-discipline-feature",
+    "notes": [
+      {
+        "label": "Our limit",
+        "text": "No single strategy is allowed to dominate the book."
+      },
+      {
+        "label": "Our stake",
+        "text": "It is our own capital, so we are the first to feel a mistake."
+      }
+    ]
   }
 ]

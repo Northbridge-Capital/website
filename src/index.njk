@@ -43,7 +43,7 @@ tags: sitemap
             <div class="back-in">
               <h3>{{ o.title }}</h3>
               <p>{{ o.back }}</p>
-              <div class="back-row"><button class="flip-back" type="button" aria-label="Flip card back">Back</button></div>
+              <div class="back-row"><a class="more" href="/{{ sections.what.path }}/{{ o.slug }}/">Read more <span aria-hidden="true">→</span></a><button class="flip-back" type="button" aria-label="Flip card back">Back</button></div>
             </div>
           </div>
         </div>
@@ -80,13 +80,13 @@ tags: sitemap
     </header>
     <div class="g12 cases">
       {%- for c in cases %}
-      <div class="c c-s4 case" style="--n:{{ loop.index0 }}">
+      <a class="c c-s4 case" href="/{{ sections.how.path }}/{{ c.slug }}/" style="--n:{{ loop.index0 }}" aria-label="Open page: {{ c.title | lower }}">
         {%- if c.video %}
         <video class="lazy-video" data-src="{{ ('cards/' + c.video + '.mp4') | media }}" poster="{{ ('cards/' + c.video + '-poster.jpg') | media }}" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
         {%- else %}
         <div class="slot slot-video" data-label="Video · card, portrait loop" aria-hidden="true"></div>
         {%- endif %}
-        <button class="goc case-toggle" type="button" aria-expanded="false" aria-label="More about {{ c.title | lower }}"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10"/></svg></button>
+        <span class="goc" aria-hidden="true">↗</span>
         <div class="glass">
           <div class="glass-top xs"><span>Principle</span><span>{{ loop.index | padStart }}</span></div>
           <h3>{{ c.title }}</h3>
@@ -94,7 +94,7 @@ tags: sitemap
           <div class="case-more"><div><p>{{ c.more }}</p></div></div>
           <div class="glass-tags xs"><span>{{ c.tags[0] }}</span><span>{{ c.tags[1] }}</span></div>
         </div>
-      </div>
+      </a>
       {%- endfor %}
     </div>
   </div>

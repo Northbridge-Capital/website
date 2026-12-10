@@ -41,9 +41,17 @@ module.exports = function (eleventyConfig) {
     return `/assets/media/${file}?v=${md5(fs.readFileSync(full))}`;
   });
 
+  // One entry per inner page: the "What we do" offers and the "How we work" cases. `group` is the key in sections.json, `number` is the
+  // position in its group and `next` wraps around. Read from disk on every build (a data file would be cached), so edits show up while serving.
+  eleventyConfig.addGlobalData("details", () => {
+    const read = (file) => JSON.parse(fs.readFileSync(path.join("src/_data", file), "utf8"));
+    const inGroup = (items, group) => items.map((item, i) => ({ ...item, group, number: i + 1, next: items[(i + 1) % items.length] }));
+    return [...inGroup(read("offers.json"), "what"), ...inGroup(read("cases.json"), "how")];
+  });
   eleventyConfig.addGlobalData("year", () => new Date().getFullYear());
 
   eleventyConfig.addWatchTarget("src/css/");
+  eleventyConfig.addWatchTarget("src/_data/*.json");   // the details global data reads these from disk, so Eleventy cannot see the dependency itself
   eleventyConfig.addWatchTarget("src/assets/js/");
 
   return {
