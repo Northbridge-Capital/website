@@ -6,6 +6,6 @@
   .slot-video::before,.vert span,.vert svg,.btn-send.busy .arr{animation:none}
   .hero-video{transition:none}
   .vert span{color:rgba(255,255,255,.7);background:none}
-  .flip,.face,.flip-btn,.pic *,.offer,.btn-ghost,.btn-ghost::before,.btn-ghost .arr,.brand-sym,.brand-sym i,.navitem,.navitem .rest,.navitem .rest>span{transition:none!important}
-  .goc,.case-more,.field label,.field .bar,.field .ok,.field .err,.form-status,.case>.slot,.case .glass,.case .glass-top,.next .arrow{transition:none}
+  .flip,.face,.flip-btn,.pic *,.offer,.person,.btn-ghost,.btn-ghost::before,.btn-ghost .arr,.brand-sym,.brand-sym i,.navitem,.navitem .rest,.navitem .rest>span{transition:none!important}
+  .bio,.more-btn,.goc,.case-more,.field label,.field .bar,.field .ok,.field .err,.form-status,.ph-bg,.person-line,.case>.slot,.case .glass,.case .glass-top,.next .arrow{transition:none}
 }
